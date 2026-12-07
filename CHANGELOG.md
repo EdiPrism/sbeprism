@@ -1,5 +1,12 @@
 # Changelog — SbePrism SBE ITCH Viewer
 
+## [1.0.2] — 2026-12-07
+- **IntelliJ 2025.1+ New UI ToolWindow Fix:** Removed `SCROLL_TAB_LAYOUT` so ToolWindow tab labels (`Matrix`, `Validate`, `Decode`, `Codegen`) always render cleanly in New UI, and replaced single-row `FlowLayout` strips with responsive multi-row `WrapPanel` bars so buttons and legend pills never clip on narrow ToolWindows.
+- **Semantic Diff `Disposer` Fix:** Registered `SbeSemanticDiffTool.DelegatingViewer`'s child `SimpleDiffViewer` in IntelliJ's `Disposer` hierarchy to eliminate shutdown `ObjectTree` disposal leaks.
+
+## [1.0.1] — 2026-11-28
+- **Direct Marketplace Links & Review Shortcut:** Updated fallback license links to `#36273`, added `Rate / Review on JetBrains Marketplace...` in the ToolWindow `?` menu, and migrated deprecated `FileEditorManager.openFile` calls to `OpenFileDescriptor`.
+
 ## [1.0.0] — 2026-11-18
 - **Initial Release (`PSBEPRISM`):**
   - Zero-hijack `<sbe:messageSchema>` XML & `.sbe` wire byte-offset pills, alignment gap / overlap badges, and hover cards showing C++20 / Rust types, standard SBE null sentinels, `mantissa * 10^exponent` decimals, enums, and `<set>` bitmasks.
